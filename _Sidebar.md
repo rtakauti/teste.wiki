@@ -1,1 +1,1 @@
-# [edit](edit)
+# [edit](#wiki-teste)
