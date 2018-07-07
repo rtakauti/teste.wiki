@@ -1,1 +1,1 @@
-# [edit](edit.md)
+# [edit](edit)
