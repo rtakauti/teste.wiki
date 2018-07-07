@@ -1,1 +1,0 @@
-# [edit](#wiki-teste)
